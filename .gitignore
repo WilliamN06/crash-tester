@@ -1,0 +1,14 @@
+# Build output
+/bin/
+/crashtest
+*.test
+*.out
+
+# Findings and saved system state can hold private files
+/findings/
+/results/
+
+# Local settings
+.env
+.vscode/
+.idea/
